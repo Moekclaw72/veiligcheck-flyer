@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta property="og:title" content="VeiligCheck - Bescherm uzelf tegen oplichting">
+<meta property="og:description" content="Twijfelt u over een bericht? Stuur het door via WhatsApp en wij checken het voor u. Gratis en binnen 30 seconden antwoord.">
+<meta property="og:image" content="https://raw.githubusercontent.com/Moekclaw72/veiligcheck-flyer/main/og-image.png">
+<meta property="og:url" content="https://moekclaw72.github.io/veiligcheck-flyer/">
+<meta property="og:type" content="website">
+<title>VeiligCheck Flyer</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Segoe UI', Arial, sans-serif; background: #fff; display: flex; justify-content: center; }
+  .flyer { width: 100%; max-width: 800px; background: #fff; }
+  .header { background: linear-gradient(135deg, #1a7a3a, #2d9a4e); padding: 30px 20px 25px; text-align: center; }
+  .shield { font-size: 40px; }
+  .brand { font-size: 36px; font-weight: 800; color: #fff; }
+  .tagline { font-size: 16px; color: rgba(255,255,255,0.9); margin-top: 6px; }
+  .question { text-align: center; padding: 25px 20px 15px; }
+  .question h2 { font-size: 26px; font-weight: 800; color: #1a1a1a; }
+  .question p { font-size: 16px; color: #666; margin-top: 6px; }
+  .bubbles { padding: 10px 16px; }
+  .bubble-container { margin-bottom: 16px; display: flex; flex-wrap: wrap; align-items: flex-start; gap: 8px; }
+  .bubble { background: #dcf8c6; border-radius: 14px 14px 14px 4px; padding: 14px 16px; max-width: 100%; box-shadow: 0 2px 6px rgba(0,0,0,0.08); }
+  .bubble p { font-size: 17px; color: #1a1a1a; line-height: 1.4; }
+  .bubble .time { font-size: 12px; color: #999; text-align: right; margin-top: 4px; }
+  .danger-badge { background: #e53e3e; color: white; font-size: 14px; font-weight: 700; padding: 5px 12px; border-radius: 20px; white-space: nowrap; }
+  .divider { text-align: center; padding: 16px 20px; }
+  .divider-line { display: flex; align-items: center; gap: 12px; }
+  .divider-line hr { flex: 1; border: none; border-top: 2px solid #e0e0e0; }
+  .divider-line span { font-size: 15px; color: #999; white-space: nowrap; font-weight: 600; }
+  .response-section { padding: 8px 16px 15px; }
+  .response-bubble { background: #f0fdf4; border: 3px solid #22c55e; border-radius: 14px; padding: 18px; max-width: 100%; margin: 0 auto; }
+  .response-bubble .verdict { font-size: 22px; font-weight: 800; color: #dc2626; margin-bottom: 6px; }
+  .response-bubble .explanation { font-size: 16px; color: #333; line-height: 1.5; margin-bottom: 8px; }
+  .response-bubble .advice { font-size: 15px; color: #1a7a3a; font-weight: 600; }
+  .cta { background: linear-gradient(135deg, #1a7a3a, #2d9a4e); padding: 25px 16px; text-align: center; margin-top: 16px; }
+  .cta h2 { font-size: 22px; font-weight: 800; color: #fff; margin-bottom: 12px; line-height: 1.3; }
+  .cta-number { background: #fff; color: #1a7a3a; font-size: 28px; font-weight: 800; padding: 12px 30px; border-radius: 12px; display: inline-block; margin: 8px 0; letter-spacing: 2px; }
+  .cta-link { font-size: 18px; color: rgba(255,255,255,0.95); margin-top: 10px; font-weight: 600; }
+  .cta-link a { color: #fff; }
+  .cta-badges { display: flex; justify-content: center; gap: 10px; margin-top: 14px; flex-wrap: wrap; }
+  .cta-badge { background: rgba(255,255,255,0.2); color: white; padding: 6px 14px; border-radius: 24px; font-size: 14px; font-weight: 600; }
+  .footer { text-align: center; padding: 14px; color: #999; font-size: 13px; }
+
+  @media (min-width: 600px) {
+    .header { padding: 40px 40px 35px; }
+    .shield { font-size: 48px; }
+    .brand { font-size: 42px; }
+    .tagline { font-size: 20px; }
+    .question { padding: 35px 40px 20px; }
+    .question h2 { font-size: 32px; }
+    .question p { font-size: 18px; }
+    .bubbles { padding: 15px 40px; }
+    .bubble p { font-size: 19px; }
+    .danger-badge { font-size: 15px; padding: 6px 14px; }
+    .response-section { padding: 8px 40px 15px; }
+    .response-bubble .verdict { font-size: 24px; }
+    .response-bubble .explanation { font-size: 18px; }
+    .response-bubble .advice { font-size: 17px; }
+    .cta { padding: 35px; }
+    .cta h2 { font-size: 28px; }
+    .cta-number { font-size: 36px; padding: 14px 40px; }
+    .cta-link { font-size: 22px; }
+    .cta-badges { gap: 20px; }
+    .cta-badge { font-size: 17px; padding: 8px 18px; }
+  }
+</style>
+</head>
+<body>
+<div class="flyer">
+  <div class="header">
+    <div class="shield">&#x1F6E1;&#xFE0F;</div>
+    <div class="brand">VeiligCheck</div>
+    <div class="tagline">Bescherming tegen oplichting via WhatsApp</div>
+  </div>
+  <div class="question">
+    <h2>Herkent u deze berichten?</h2>
+    <p>Dit zijn voorbeelden van oplichting</p>
+  </div>
+  <div class="bubbles">
+    <div class="bubble-container">
+      <div class="bubble">
+        <p>Hoi mam, ik heb een nieuw nummer. Kan je even 500 euro overmaken? Het is heel dringend!</p>
+        <div class="time">14:23 &#x2713;&#x2713;</div>
+      </div>
+      <div class="danger-badge">&#x26A0;&#xFE0F; OPLICHTING</div>
+    </div>
+    <div class="bubble-container">
+      <div class="bubble">
+        <p>Beste klant, wij zijn van de afdeling veiligheid van uw bank. Er is verdachte activiteit op uw rekening. Bel direct 0800-XXXXX.</p>
+        <div class="time">09:41 &#x2713;&#x2713;</div>
+      </div>
+      <div class="danger-badge">&#x26A0;&#xFE0F; OPLICHTING</div>
+    </div>
+    <div class="bubble-container">
+      <div class="bubble">
+        <p>U heeft een openstaande betaling bij de Belastingdienst van 147,50. Betaal nu via deze link om extra kosten te voorkomen.</p>
+        <div class="time">11:07 &#x2713;&#x2713;</div>
+      </div>
+      <div class="danger-badge">&#x26A0;&#xFE0F; OPLICHTING</div>
+    </div>
+  </div>
+  <div class="divider">
+    <div class="divider-line"><hr><span>Zo antwoordt VeiligCheck</span><hr></div>
+  </div>
+  <div class="response-section">
+    <div class="response-bubble">
+      <div class="verdict">&#x1F534; GEVAARLIJK</div>
+      <div class="explanation">Dit bericht lijkt sterk op oplichting. Iemand doet zich voor als uw kind en vraagt om geld via een nieuw nummer.</div>
+      <div class="advice">&#x2705; Advies: Maak geen geld over. Bel uw kind op het nummer dat u al kent.</div>
+    </div>
+  </div>
+  <div class="cta">
+    <h2>Twijfelt u over een bericht?<br>Stuur het door naar VeiligCheck!</h2>
+    <div class="cta-number">06-30952408</div>
+    <div class="cta-link">Of klik: <a href="https://wa.me/31630952408">wa.me/31630952408</a></div>
+    <div class="cta-badges">
+      <div class="cta-badge">&#x2705; Gratis</div>
+      <div class="cta-badge">&#x26A1; Binnen 30 seconden</div>
+      <div class="cta-badge">&#x1F1F3;&#x1F1F1; In gewoon Nederlands</div>
+    </div>
+  </div>
+  <div class="footer">Een initiatief van VeiligCheck &mdash; Bescherming voor uw ouders</div>
+</div>
+</body>
+</html>
